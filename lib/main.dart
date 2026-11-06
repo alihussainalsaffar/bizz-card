@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 // contact, so regenerate it if the phone or email changes.
 const String firstName = 'Ali';
 const String lastName = 'Alsaffar';
-const int age = 0;
+const int age = 21;
 const String phone = '+973 0000 0000';
 const String email = 'aalsaffar@example.com';
 
